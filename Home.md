@@ -10,6 +10,12 @@ There's not much documentations for now. If you'll like to help, drop me a messa
 
 This section describes the sensors and actuators available in Gears.
 
+## Python References
+
+[Ev3dev](https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/) Not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
+
+[Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it.
+
 ## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
 
 This section describes the challenges available under the "World" button in the Simulator panel.
