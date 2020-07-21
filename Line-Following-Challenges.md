@@ -1,6 +1,6 @@
 # Line Following Challenges
 
-This set of challenges involves programming your robot to follow a line using the color sensor. Later challenges adds in obstacles to avoid and junctions to navigate.
+This set of challenges involves programming your robot to follow a line using the color sensor. Later challenges adds in obstacles to avoid and junctions to navigate. Most of the challenges have no end point, so just drive until your robot falls off the table. Don't worry; it won't break. 😊
 
 An additional meta-challenge to attempt, would be to write a single program that can complete all of the challenges (except "Junctions 1"). This means that you can only press "Run" at the start of each challenge, without making any changes to your program.
 
@@ -36,3 +36,43 @@ Detecting if you have rejoined the line pass the obstacle can be easily handled 
 
 ## Junctions 1
 
+This challenge tests your robot's ability to navigate to any arbitrary point while line following. This is used extensively in the World Robots Olympiad games. To handle the junctions, you should first prepare...
+
+1. Double sensor line following function
+2. Single sensor (Left) line following function
+3. Single sensor (Right) line following function
+4. Left turn function
+5. Right turn function
+6. U-Turn function
+
+If you have been doing the previous challenges, you should already have most of these ready.
+
+Next, modify the line following functions to stop on junctions. For example, the double sensor function should stop when both sensors are reading a low value (ie. both sensors are seeing black). With these functions ready, navigating to any point on the map should be a simple matter of chaining a sequence of functions together.
+
+### Task 1
+
+* Pick a random point (eg. "D")
+* Program your robot to go there and stop
+
+### Task 2
+
+* Pick a series of random points (eg. "C, L, A, Q, J,")
+* Program your robot to go to each end point in turn
+* Beep at each point and stop at the last
+
+If your functions are well prepared, these two tasks should be trivial. Repeat task 2 a few times (...with a new series of random points), until you are able to consistently succeed on the first attempt.
+
+## Junctions 2
+
+This time, the direction of turn at each junction is marked with a green square. Open up the challenge in Gears for an illustrated guide on how to interpret the green squares.
+
+Colors can be tricky to detect. The RGB values can differ greatly depending on the shade of green used, and the position of the color sensor (eg. halfway between green and black) can have a large impact as well. If the color is distinct enough, a simple set of conditions can be sufficient to detect it. Example...
+
+```
+# Pseudo Code. Don't copy this.
+IF red < 50 AND green > 150 AND blue < 50; THEN
+  TURN()
+END IF
+```
+
+But in many cases, it is better to convert the RGB (Red, Green, Blue) values into HSV (Hue, Saturation, Value). See https://en.wikipedia.org/wiki/HSL_and_HSV for an explanation of HSV and the algorithm to convert from RGB to HSV. If you're programming in Python, the Ev3dev API provides built in conversion into HSV (See https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/sensors.html for details).
