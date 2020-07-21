@@ -1,5 +1,3 @@
-# Fire Rescue
-
 The Fire Rescue challenges are meant to be fun challenges that students can work on after learning the basics. Before starting on these challenges, a student should know...
 
 ### Required
