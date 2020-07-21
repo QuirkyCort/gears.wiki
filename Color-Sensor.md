@@ -1,5 +1,3 @@
-# Color Sensor
-
 This simulates a color sensor, not unlike those found on a Lego EV3 robot.
 
 ## Working Principles (Simulator)
