@@ -1,5 +1,3 @@
-# Gyro Challenges
-
 The gyro challenges focuses on moving accurately. Imperfections in the wheel, floor, motors, weight balance, etc. means that a real robot will never drive perfectly straight without some means to align itself. Similarly, the GearsBot will not drive perfectly straight without help (...especially at higher speed where the tires tends to slip). If a line is available for the robot to follow, that would be best. When there are no lines available, the gyro can help the robot maintain an accurate heading.
 
 ## Straight Run
