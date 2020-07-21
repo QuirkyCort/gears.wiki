@@ -1,0 +1,19 @@
+# Sensors
+
+* Color Sensor
+* Ultrasonic Sensor
+* Gyro Sensor
+* GPS Sensor*
+
+\* _Virtual sensor that doesn't have a real life equivalent._
+
+# Actuators
+
+* Arm Actuator
+* Electro-Magnet
+
+\* _Virtual actuator that doesn't have a real life equivalent._
+
+# Others
+
+* Box Block
