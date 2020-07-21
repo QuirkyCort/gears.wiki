@@ -14,3 +14,4 @@ This section describes the challenges available under the "World" button in the 
 
 [Ultrasonic Sensor tutorial contributed by Kit Mun](https://youtu.be/BIVv3m1G72M)
 
+## [FAQ](https://github.com/QuirkyCort/gears/wiki/FAQ)
