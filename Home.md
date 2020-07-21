@@ -6,6 +6,10 @@ Gears is easy enough to be used by beginners, but the primary audience is interm
 
 There's not much documentations for now. If you'll like to help, drop me a message (cort@aposteriori.com.sg). All help are appreciated.
 
+## Sensors and Actuators ([link](https://github.com/QuirkyCort/gears/wiki/Sensors-and-Actuators))
+
+This section describes the sensors and actuators available in Gears.
+
 ## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
 
 This section describes the challenges available under the "World" button in the Simulator panel.
