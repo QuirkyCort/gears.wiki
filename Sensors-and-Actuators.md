@@ -10,10 +10,10 @@
 # Actuators
 
 * [Arm Actuator](https://github.com/QuirkyCort/gears/wiki/Arm-Actuator)
-* Electro-Magnet
+* [Electro-Magnet](https://github.com/QuirkyCort/gears/wiki/Electro-Magnet) *
 
 \* _Virtual actuator that doesn't have a real life equivalent._
 
 # Others
 
-* Box Block
+* [Box Block](https://github.com/QuirkyCort/gears/wiki/Box-Block)
