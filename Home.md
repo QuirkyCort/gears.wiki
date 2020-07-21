@@ -6,7 +6,7 @@ Gears is easy enough to be used by beginners, but the primary audience is interm
 
 There's not much documentations for now. If you'll like to help, drop me a message (cort@aposteriori.com.sg). All help are appreciated.
 
-## [Challenges](https://github.com/QuirkyCort/gears/wiki/Challenges)
+## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
 
 This section describes the challenges available under the "World" button in the Simulator panel.
 
@@ -14,4 +14,4 @@ This section describes the challenges available under the "World" button in the 
 
 [Ultrasonic Sensor tutorial contributed by Kit Mun](https://youtu.be/BIVv3m1G72M)
 
-## [FAQ](https://github.com/QuirkyCort/gears/wiki/FAQ)
+## FAQ ([link](https://github.com/QuirkyCort/gears/wiki/FAQ))
