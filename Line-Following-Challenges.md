@@ -1,5 +1,3 @@
-# Line Following Challenges
-
 This set of challenges involves programming your robot to follow a line using the color sensor. Later challenges adds in obstacles to avoid and junctions to navigate. Most of the challenges have no end point, so just drive until your robot falls off the table. Don't worry; it won't break. 😊
 
 An additional meta-challenge to attempt, would be to write a single program that can complete all of the challenges (except "Junctions 1"). This means that you can only press "Run" at the start of each challenge, without making any changes to your program.
