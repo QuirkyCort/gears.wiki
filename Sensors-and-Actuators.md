@@ -9,7 +9,7 @@
 
 # Actuators
 
-* Arm Actuator
+* [Arm Actuator](https://github.com/QuirkyCort/gears/wiki/Arm-Actuator)
 * Electro-Magnet
 
 \* _Virtual actuator that doesn't have a real life equivalent._
