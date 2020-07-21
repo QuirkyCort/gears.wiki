@@ -11,3 +11,15 @@ It works by simulating a virtual camera at the sensor location, capturing an ima
 * When in reflected light intensity mode, an EV3 color sensor uses only the red channel. The simulated sensor uses the average of red, green, and blue.
 
 * The Lego EV3 is capable of making thousands of color sensor readings per second. As the process of rendering an image for the virtual camera is slow, the number of readings per second for the simulated sensor is much lower. Depending on the CPU and graphics card, you may see as little as 20 - 30 readings per second.
+
+## Configurations
+Default values are shown below.
+```
+type: 'ColorSensor',
+options: {
+  sensorResolution: 8,
+  sensorMinRange: 0.1,
+  sensorMaxRange: 5,
+  sensorFov: 1.3
+}
+```
