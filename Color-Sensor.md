@@ -6,7 +6,7 @@ It works by simulating a virtual camera at the sensor location, capturing an ima
 
 ## Differences from a real sensor
 
-* Readings from a real sensor is affected by distance (ie. nearer objects gives a higher value). The simulated sensor readings is not affected by distance, as long as the object is within range (...currently 5cm). This range is set to 5cm by default.
+* Readings from a real sensor is affected by distance (ie. nearer objects gives a higher value). The simulated sensor readings is not affected by distance, as long as the object is within range. This range is set to 5cm by default.
 
 * When in reflected light intensity mode, an EV3 color sensor uses only the red channel. The simulated sensor uses the average of red, green, and blue.
 
