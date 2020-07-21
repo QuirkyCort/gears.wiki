@@ -1,7 +1,7 @@
 # Sensors
 
 * [Color Sensor](https://github.com/QuirkyCort/gears/wiki/Color-Sensor)
-* Ultrasonic Sensor
+* [Ultrasonic Sensor](https://github.com/QuirkyCort/gears/wiki/Ultrasonic-Sensor)
 * Gyro Sensor
 * GPS Sensor*
 
