@@ -1,4 +1,4 @@
-# Welcome to the Gears wiki!
+# ![](images/logo.png) Welcome to the Gears wiki!
 
 Gears (aka GearsBot) is a 3D Robotics simulator. It supports programming in blocks (...using Blockly. Blocks autoconverts to Python) and in Python (...Ev3dev and Pybricks). The generated Python code can run on both Gears as well as on a real robot with no modifications.
 
