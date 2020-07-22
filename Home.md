@@ -2,19 +2,19 @@
 
 Gears (aka GearsBot) is a 3D Robotics simulator. It supports programming in blocks (...using Blockly. Blocks autoconverts to Python) and in Python (...Ev3dev and Pybricks). The generated Python code can run on both Gears as well as on a real robot with no modifications.
 
-Gears is easy enough to be used by beginners, but the primary audience is intermediate to advanced users. Unlike some other robotics simulator (eg. Vexcode VR and Ev3DevSim) which do not simulate some physical effects (eg. tire friction), Gears tries to achieve as realistic a simulation as is practicable. This means that just like a real robot, a GearsBot will experience tire slippages and other effects that prevent the robot from travelling straight without the help of a line or gyro. This can make Gears a little harder to use for beginners, but facilitates intermediate to advanced students in learning how to deal with such inaccuracies in their real robots.
+Gears is easy enough to be used by beginners, but the primary audience is intermediate to advanced users. Some robotics simulator (eg. Vexcode VR and Ev3DevSim) simplifies the physics simulation to make it easier for beginners, but Gears tries to achieve as realistic a simulation as is practicable. This means that just like a real robot, a GearsBot will experience tire slippages and other effects that prevent the robot from travelling straight without the help of a line or gyro. This can make Gears a little harder to use for beginners, but facilitates intermediate to advanced students in learning how to deal with such inaccuracies in their real robots.
 
-There's not much documentations for now. If you'll like to help, drop me a message (cort@aposteriori.com.sg). All help are appreciated.
+If you'll like to help with documentations, testing, or coding, drop me a message (cort@aposteriori.com.sg). All help are appreciated.
 
 ## Sensors and Actuators ([link](https://github.com/QuirkyCort/gears/wiki/Sensors-and-Actuators))
 
-This section describes the sensors and actuators available in Gears.
+This section describes the sensors and actuators available in Gears. Most of the components are based on EV3 parts, but there are also a few virtual components that only exists in the simulator.
 
 ## Python References
 
-[Ev3dev](https://github.com/QuirkyCort/gears/wiki/Ev3dev-API-Support) Not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
+[Ev3dev](https://github.com/QuirkyCort/gears/wiki/Ev3dev-API-Support) Most, but not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
 
-[Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it.
+[Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it. As the official Pybricks API lacks many features used in Gears (eg. no move_tank or move_steering), Gears will add functions to the generate Python to replace them. This can result in messier code.
 
 ## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
 
