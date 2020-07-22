@@ -12,7 +12,7 @@ This section describes the sensors and actuators available in Gears.
 
 ## Python References
 
-[Ev3dev](https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/stable/) Not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
+[Ev3dev](https://github.com/QuirkyCort/gears/wiki/Ev3dev-API-Support) Not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
 
 [Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it.
 
