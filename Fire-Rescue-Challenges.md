@@ -41,8 +41,8 @@ These rules are common to all the challenges. Some world may have additional rul
 * Red victims are worth 10 points each.
 * Green victims are worth 5 points each.
 * If an ambulance in present in the map, dropping the victim in the ambulance will score an additional 5 points.
-![](images/ambulance.png)
 
+![](images/ambulance.png)
 _Ambulance at red rescue point_
 
 ## Fire at the Grocers
