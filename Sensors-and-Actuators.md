@@ -4,6 +4,7 @@
 * [Ultrasonic Sensor](https://github.com/QuirkyCort/gears/wiki/Ultrasonic-Sensor)
 * [Gyro Sensor](https://github.com/QuirkyCort/gears/wiki/Gyro-Sensor)
 * [GPS Sensor](https://github.com/QuirkyCort/gears/wiki/GPS-Sensor)*
+* [Laser Range Sensor](https://github.com/QuirkyCort/gears/wiki/Laser-Range-Sensor)*
 
 \* _Virtual sensor that doesn't have a real life equivalent._
 
