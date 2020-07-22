@@ -26,6 +26,8 @@ These rules are common to all the challenges. Some world may have additional rul
 * Unless decided otherwise by the game master, the player may use any robot.
 
 ### Victims
+![](images/victims.png)
+
 * The victims to be rescued consists of red and green blocks.
 * The victims blocks can be picked up using the robot's magnet.
 * The red victims will disappear after some time (...exact time depends on the map).
