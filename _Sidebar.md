@@ -2,7 +2,7 @@
 
 [Sensors and Actuators](https://github.com/QuirkyCort/gears/wiki/Sensors-and-Actuators)
 
-[Challenges](https://github.com/QuirkyCort/gears/wiki/Sensors-and-Actuators)
+[Challenges](https://github.com/QuirkyCort/gears/wiki/Challenges)
 
 [Tutorials](https://github.com/QuirkyCort/gears/wiki/Tutorials)
 
