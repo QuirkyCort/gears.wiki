@@ -17,6 +17,5 @@ options: {
   components: []
 }
 ```
-\* _Additional components can be added to the "components" section._
-
+\* _Additional components can be added to the "components" section._  
 \** _When installed at the end of an arm, a lower mass is recommended._
