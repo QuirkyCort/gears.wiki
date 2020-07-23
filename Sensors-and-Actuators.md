@@ -2,15 +2,16 @@
 
 * [Color Sensor](https://github.com/QuirkyCort/gears/wiki/Color-Sensor)
 * [Ultrasonic Sensor](https://github.com/QuirkyCort/gears/wiki/Ultrasonic-Sensor)
+* [Laser Range Sensor](https://github.com/QuirkyCort/gears/wiki/Laser-Range-Sensor)*
 * [Gyro Sensor](https://github.com/QuirkyCort/gears/wiki/Gyro-Sensor)
 * [GPS Sensor](https://github.com/QuirkyCort/gears/wiki/GPS-Sensor)*
-* [Laser Range Sensor](https://github.com/QuirkyCort/gears/wiki/Laser-Range-Sensor)*
 
 \* _Virtual sensor that doesn't have a real life equivalent._
 
 # Actuators
 
 * [Arm Actuator](https://github.com/QuirkyCort/gears/wiki/Arm-Actuator)
+* [Swivel Actuator](https://github.com/QuirkyCort/gears/wiki/Swivel-Actuator)
 * [Electro-Magnet](https://github.com/QuirkyCort/gears/wiki/Electro-Magnet) *
 
 \* _Virtual actuator that doesn't have a real life equivalent._
