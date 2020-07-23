@@ -10,15 +10,15 @@ If you'll like to help with documentations, testing, or coding, drop me a messag
 
 This section describes the sensors and actuators available in Gears. Most of the components are based on EV3 parts, but there are also a few virtual components that only exists in the simulator.
 
+## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
+
+This section describes the challenges available under the "World" button in the Simulator panel.
+
 ## Python References
 
 [Ev3dev](https://github.com/QuirkyCort/gears/wiki/Ev3dev-API-Support) Most, but not all API are supported. If something you need is missing, drop me an email or post a new issue on Github.
 
 [Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it. As the official Pybricks API lacks many features used in Gears (eg. no move_tank or move_steering), Gears will add functions to the generate Python to replace them. This can result in messier code.
-
-## Challenges ([link](https://github.com/QuirkyCort/gears/wiki/Challenges))
-
-This section describes the challenges available under the "World" button in the Simulator panel.
 
 ## Video Tutorials
 
