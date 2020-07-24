@@ -1,0 +1,33 @@
+This simulates an spring-loaded paintball launcher. It's a possible, if challenging build using a typical educational robotics kit, but will likely be much larger and perform poorer than the one in the simulator.
+
+To operate the launcher, you must first run the motor in reverse (eg. "run motor on port D at 100% for -2 rotations"). This will pull the spring back. The further back you pull the spring, the more powerful the eventual launch. The default configurations allows you to pull it back for at most 1000 degrees.
+
+To fire, turn the motor forward (eg. "run motor on port D at 100% for 1 rotations"). Any amount of forward rotation will cause the paintball to launch.
+
+## Differences from a paintball launcher
+
+* A typical paintball gun operates using compressed gasses and not springs.
+
+* A typical paintball gun can propel its paintball for about 90 meters (...but is effective for only a fraction of that range). In its default configurations, the simulated paintball can reach only around 4 meters (...but since it's just a computer simulation, it can be configured to reach Mars).
+
+## Configurations
+Default values are shown below.
+```
+type: 'PaintballLauncherActuator',
+options: {
+  drawBackLimit: -1000,
+  powerScale: 2,
+  maxSpeed: 600,
+  color: 0,
+  ttl: 10000
+}
+```
+drawBackLimit: The limit that you can pull back the spring in degrees.
+
+powerScale: This is multiplied by the spring drawback to determine the initial velocity of the paintball. Increasing this will increase the paintball speed.
+
+maxSpeed: The maximum rotation speed of the motor. This is NOT the maximum speed of the paintball.
+
+color: Color of the paintball. From 0 to 5, they are Blue, Cyan, Green, Yellow, Red, Magenta
+
+ttl: Time-To-Live in milliseconds. After this duration, the paintball will be removed.
