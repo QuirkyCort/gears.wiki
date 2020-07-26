@@ -23,3 +23,10 @@ options: {
   sensorFov: 1.3
 }
 ```
+sensorResolution: The resolution of the image captured by the virtual camera. The default is an 8x8 image. You generally should not change this.
+
+sensorMinRange: Anything closer than this range (...in cm) will not be seen by the virtual camera.
+
+sensorMaxRange: Anything further than this range (...in cm) will not be seen by the virtual camera.
+
+sensorFov: The sensor's field of view (...in radian). The default of 1.3 is around (74.5 degrees).
