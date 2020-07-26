@@ -21,7 +21,8 @@ options: {
   powerScale: 2,
   maxSpeed: 600,
   color: 0,
-  ttl: 10000
+  ttl: 10000,
+  ammo: -1
 }
 ```
 drawBackLimit: The limit that you can pull back the spring in degrees.
@@ -33,3 +34,5 @@ maxSpeed: The maximum rotation speed of the motor. This is NOT the maximum speed
 color: Color of the paintball. From 0 to 5, they are Blue, Cyan, Green, Yellow, Red, Magenta
 
 ttl: Time-To-Live in milliseconds. After this duration, the paintball will be removed.
+
+ammo: The amount of ammo available to the launcher at start. Set to "-1" for unlimited ammo. Some worlds may limit the available ammo and will override this setting.
