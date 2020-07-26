@@ -17,3 +17,6 @@ options: {
   maxPower: 4000
 }
 ```
+maxRange: If the center of the object is more than this distance (...in cm) away from the electro magnet, it will not be attracted.
+
+maxPower: The attraction force of the electro magnet at a distance of 1cm. If the distance is greater than 1cm, the force will be reduced.
