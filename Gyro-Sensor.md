@@ -2,7 +2,7 @@ This simulates a gyro sensor, not unlike those found on a Lego EV3 robot. Note t
 
 ## Working Principles (Simulator)
 
-This simply returns the heading of the robot. A reset will set the current angle to zero.
+This simply returns the heading of the sensor. A reset will set the current angle to zero.
 
 ## Differences from a real sensor
 
