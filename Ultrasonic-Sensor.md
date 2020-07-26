@@ -22,3 +22,7 @@ options: {
   rayLength: 255,
   rayIncidentLimit: 0.698132
 }
+```
+rayLength: Maximum distance detectable by the ultrasonic sensor.
+
+rayIncidentLimit: If the angle of incident is greater than this angle (...in radian), the object will be ignored.
