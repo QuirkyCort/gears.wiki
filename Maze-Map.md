@@ -28,16 +28,16 @@ This world generates a configurable maze. There are many challenges that can tak
 
 For all of these challenges, you may vary the number of columns and rows for increased or reduced difficulty.
 
-# Basic
+### Basic
 * (Perfect Maze) Navigate to the red cell and stop there.
 * (Perfect Maze) Navigate to every colored cell and stop at the last.
 * (Perfect Maze) Try the previous two challenges using the "Maze Runner MkII" robot.
 
-# Intermediate
+### Intermediate
 * (Imperfect Maze) Pick a random color and navigate to that cell. You should repeat this a few times with different mazes, as depending on the position of the maze's "imperfection", your robot may not be affected.
 * (Perfect) Robot is allowed to explore the maze for some time (eg. 5 mins). When ready, it should go to the red cell, sound a beep, then navigate to the green cell. The shortest path from red to green (...in number of cells) wins. All movement before the beep are ignored.
 * (Imperfect Maze) The same as the previous challenge, but with an imperfect maze.
 
-# Advanced
+### Advanced
 * (Imperfect Maze) Noticed that the outer walls are a different color from the inner walls? Can your robot make use of that to improve your navigation algorithm?
 * (Imperfect Maze) Reduced the wall height and configure a robot with additional sensors that lets it see over the wall. Can you make use of this added information bot improve your navigation?
