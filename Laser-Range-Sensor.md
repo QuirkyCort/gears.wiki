@@ -19,3 +19,5 @@ type: 'LaserRangeSensor',
 options: {
   rayLength: 400,
 }
+```
+rayLength: Maximum distance detectable by the laser range sensor.
