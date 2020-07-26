@@ -8,7 +8,7 @@ It works by sending out a single rays and checking if it hits any objects. Unlik
 
 ## Differences from a real sensor
 
-* The simulated sensor uses a ray of zero width. The field of view of a real laser range finder can vary widely depending on the model; ranges from 0.5 degrees to 25 degrees are commonly found, but will never be ze
+* The simulated sensor uses a ray of zero width. The field of view of a real laser range finder can vary widely depending on the model; ranges from 0.5 degrees to 25 degrees are commonly found, but a real sensor will never have a zero degrees field of view.
 
 * For a real sensor, detection depends on the object surface. Reflective or transparent materials may not be detected. The simulated sensor does not consider reflectiveness or transparency.
 
