@@ -1,10 +1,12 @@
-This simulates an spring-loaded paintball launcher. It's a possible, if challenging build using a typical educational robotics kit, but will likely be much larger and perform poorer than the one in the simulator.
+This simulates a spring-loaded paintball launcher. It's a possible, if challenging build, using a typical educational robotics kit, but will likely be much larger and perform poorer than the one in the simulator.
 
 To operate the launcher, you must first run the motor in reverse (eg. "run motor on port D at 100% for -2 rotations"). This will pull the spring back. The further back you pull the spring, the more powerful the eventual launch. The default configurations allows you to pull it back for at most 1000 degrees.
 
 To fire, turn the motor forward (eg. "run motor on port D at 100% for 1 rotations"). Any amount of forward rotation will cause the paintball to launch.
 
-## Differences from a paintball launcher
+## Differences from a real paintball launcher
+
+* **IMPORTANT**: Gravity in the simulator is only 0.981 m/s<sup>2</sup>. This is because the physics engine used is not effective at simulating small objects (...less than 1m) resulting in a lot of jitter. The reduced gravity allows for a more stable simulation.
 
 * A typical paintball gun operates using compressed gasses and not springs.
 
