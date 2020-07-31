@@ -17,10 +17,10 @@ A real sensor works by detecting the returned echo, and is not effective when th
 ## Configurations
 Default values are shown below.
 ```
-type: 'UltrasonicSensor',
-options: {
-  rayLength: 255,
-  rayIncidentLimit: 0.698132
+"type": "UltrasonicSensor",
+"options": {
+  "rayLength": 255,
+  "rayIncidentLimit": 0.698132
 }
 ```
 rayLength: Maximum distance detectable by the ultrasonic sensor.
