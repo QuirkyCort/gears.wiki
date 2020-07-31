@@ -5,3 +5,5 @@ Besides the image world, all other worlds are also capable of saving a configura
 Unless otherwise stated, all distances are in cm and all angles are in radians.
 
 ### [Robot Configurations](https://github.com/QuirkyCort/gears/wiki/Robot-Configurations)
+
+### [Image World Configurations](https://github.com/QuirkyCort/gears/wiki/Image-World-Configurations)
