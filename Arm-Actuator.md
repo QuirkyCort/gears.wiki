@@ -11,13 +11,13 @@ It is possible to connect other components to an arm actuator, including another
 ## Configurations
 Default values are shown below.
 ```
-type: 'ArmActuator',
-options: {
-  armLength: 18,
-  minAngle: -5,
-  maxAngle: 180,
-  mass: 100,
-  components: []
+"type": "ArmActuator",
+"options": {
+  "armLength": 18,
+  "minAngle": -5,
+  "maxAngle": 180,
+  "mass": 100,
+  "components": []
 }
 ```
 \* _Additional components can be added to the "components" section._  
