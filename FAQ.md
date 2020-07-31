@@ -12,8 +12,8 @@ The simulated robot reads the color sensor much slower than a real robot, especi
 ### There's no difference between 90% speed and 100% speed.
 If you're using a real EV3 robot, there's no difference in 90% and 100% speed either. A real EV3 robot is physically capable of reaching only about 80% to 90% speed. The software allows you to set a higher speed, but the motor isn't capable of reaching it. A GearsBot max out at around 80% speed.
 
-### Can I create my own custom robot?
-Yes. Click "Robot -> Save to file". This will give you a JSON file that you can edit to create your own custom robot. Eventually, I'll get around to creating a GUI robot configurator, but editing the JSON isn't hard either. IMPORTANT NOTE: Angles in the JSON file is in radians while positions are in cm.
+### Can I create my own custom robot or game world?
+Yes. See the [Customization Guide](https://github.com/QuirkyCort/gears/wiki/Customization-Guide).
 
 ### I think I found a bug.
 Open a new issue on Github or drop me an email.
