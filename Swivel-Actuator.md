@@ -11,10 +11,10 @@ It is possible to connect other components to an swivel actuator. The connected 
 ## Configurations
 Default values are shown below.
 ```
-type: 'SwivelActuator',
-options: {
-  mass: 100,
-  components: []
+"type": "SwivelActuator",
+"options": {
+  "mass": 100,
+  "components": []
 }
 ```
 \* _Additional components can be added to the "components" section._  
