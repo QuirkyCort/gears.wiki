@@ -22,4 +22,4 @@ Open a new issue on Github or drop me an email.
 Sure. My work at [A Posteriori](https://aposteriori.com.sg) keeps me fed. It's hard to keep working on Gears if I'm starving.
 
 ### I'll like to use GearsBot at my school, club, robotics learning center without paying you any money.
-It's a Free and Open Source software. Go ahead.
+It's a [Free](https://www.gnu.org/philosophy/free-sw.en.html) and [Open Source](https://opensource.com/resources/what-open-source) software. Go ahead.
