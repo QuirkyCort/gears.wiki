@@ -15,12 +15,12 @@ It works by simulating a virtual camera at the sensor location, capturing an ima
 ## Configurations
 Default values are shown below.
 ```
-type: 'ColorSensor',
-options: {
-  sensorResolution: 8,
-  sensorMinRange: 0.1,
-  sensorMaxRange: 5,
-  sensorFov: 1.3
+"type": "ColorSensor",
+"options": {
+  "sensorResolution": 8,
+  "sensorMinRange": 0.1,
+  "sensorMaxRange": 5,
+  "sensorFov": 1.3
 }
 ```
 sensorResolution: The resolution of the image captured by the virtual camera. The default is an 8x8 image. You generally should not change this.
