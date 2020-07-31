@@ -15,9 +15,9 @@ It works by sending out a single rays and checking if it hits any objects. Unlik
 ## Configurations
 Default values are shown below.
 ```
-type: 'LaserRangeSensor',
-options: {
-  rayLength: 400,
+"type": "LaserRangeSensor",
+"options": {
+  "rayLength": 400,
 }
 ```
 rayLength: Maximum distance detectable by the laser range sensor.
