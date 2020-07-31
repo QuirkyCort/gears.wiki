@@ -19,7 +19,7 @@ Yes. See the [Customization Guide](https://github.com/QuirkyCort/gears/wiki/Cust
 Open a new issue on Github or drop me an email.
 
 ### I'll like to pay you large sums of money to teach GearsBot at our school.
-Sure. My work at [A Posteriori](https://aposteriori.com.sg) keeps me fed. It's hard to keep working on Gears if I'm falling unconscious from hunger.
+Sure. My work at [A Posteriori](https://aposteriori.com.sg) keeps me fed. It's hard to keep working on Gears if I'm starving.
 
 ### I'll like to use GearsBot at my school, club, robotics learning center without paying you any money.
 It's a Free and Open Source software. Go ahead.
