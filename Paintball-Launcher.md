@@ -15,14 +15,14 @@ To fire, turn the motor forward (eg. "run motor on port D at 100% for 1 rotation
 ## Configurations
 Default values are shown below.
 ```
-type: 'PaintballLauncherActuator',
-options: {
-  drawBackLimit: -1000,
-  powerScale: 2,
-  maxSpeed: 600,
-  color: 0,
-  ttl: 10000,
-  ammo: -1
+"type": "PaintballLauncherActuator",
+"options": {
+  "drawBackLimit": -1000,
+  "powerScale": 2,
+  "maxSpeed": 600,
+  "color": 0,
+  "ttl": 10000,
+  "ammo": -1
 }
 ```
 drawBackLimit: The limit that you can pull back the spring in degrees.
