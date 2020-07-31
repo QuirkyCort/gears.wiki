@@ -20,7 +20,7 @@ This section describes the challenges available under the "World" button in the 
 
 [Pybricks](https://docs.pybricks.com/en/latest/) Gears currently only generate Pybricks code, but cannot run it. As the official Pybricks API lacks many features used in Gears (eg. no move_tank or move_steering), Gears will add functions to the generate Python to replace them. This can result in messier code.
 
-## Customization ([link](https://github.com/QuirkyCort/gears/wiki/Customization-Guide))
+## Customization Guide ([link](https://github.com/QuirkyCort/gears/wiki/Customization-Guide))
 
 The robot and image world are highly customizable through editing of their downloaded configuration files. This can be useful in creating your own missions and challenges. Read the customization guide to learn how.
 
