@@ -11,10 +11,10 @@ To control the magnet, just set the speed of the motor that it is simulating. Tu
 ## Configurations
 Default values are shown below.
 ```
-type: 'MagnetActuator',
-options: {
-  maxRange: 8,
-  maxPower: 4000
+"type": "MagnetActuator",
+"options": {
+  "maxRange": 8,
+  "maxPower": 4000
 }
 ```
 maxRange: If the center of the object is more than this distance (...in cm) away from the electro magnet, it will not be attracted.
