@@ -13,8 +13,8 @@ This simply returns the heading of the sensor. A reset will set the current angl
 ## Configurations
 Default values are shown below.
 ```
-type: 'GyroSensor',
-options: {
+"type": "GyroSensor",
+"options": {
 }
 ```
 \* _The Gyro Sensor has no options and you can only set position and not rotation._
