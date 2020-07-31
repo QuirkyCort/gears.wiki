@@ -13,8 +13,8 @@ This simply returns the position of the GPS sensor. Note that the GPS sensor is 
 ## Configurations
 Default values are shown below.
 ```
-type: 'GPSSensor',
-options: {
+"type": "GPSSensor",
+"options": {
 }
 ```
 \* _The GPS Sensor has no options and you can only set position and not rotation._
