@@ -1,0 +1,52 @@
+### Start
+* Click **"World -> Generate from image"** and set the options accordingly. **DO NOT** click **"Ok"**. Instead, click **"Save"** when done.
+* Open the saved file in your text editor or JSON editor.
+
+### Ignore
+You can safely ignore these fields. Do not change them.
+* **worldName, length, width**
+
+### Image
+* **image**: This selects the built-in image.
+* **imageURL**: This is for using your own external image. You'll need to first upload the image to a compatible website (...I recommend using Imgur), and obtain the URL of the image. Be sure to **use the URL of the image** and **NOT the URL of the Imgur page** (...right click on the image, then "Copy image location/address").
+
+### Walls
+* These are the same as what you see in the configuration window: **wall, wallHeight, wallThickness**
+
+### Physics
+* **groundFriction** and **wallFriction** controls the friction coefficient of the ground and walls.
+* groundRestitution and wallRestitution controls how "bouncy" the object is when collided with. A value of 1 will make for a very "bouncy" interaction.
+* If you have added any obstacles, they'll uses the physics parameters for the wall.
+
+### Obstacles and Magnetics
+You can add obstacles (...immovable, blocks robot movement) and magnetic items (...movable, can be attracted by the robot's magnet) to your game world. Here's an example...
+
+```
+  "obstacles": [
+    [[-50, 10, 0], [10,20,40], [0, 0.1, 0]],
+    [[-70, 20, 0], [10,10,40]],
+    [[-50, -20, 0]]
+  ],
+  "magnetics": [
+    [[50, -10, 0], [10, 10, 1], [0, -0.2, 0]],
+    [[70, -30, 0], [10, 10, 1]],
+    [[50, 20, 0]]
+  ],
+```
+
+Let's examine the first obstacle...
+```
+[[-50, 10, 0], [10,20,40], [0, 0.1, 0]]
+```
+The first set of numbers... **[-50, 10, 0]** ...sets the position of the obstacle. First number is for left-right, second is forward-back, and the last is up-down. Note that the center of the world is **[0, 0, 0]**.
+
+The second set of numbers... **[10,20,40]** ...sets the size of the object. First number is for width, second for depth, third for height. This is optional and if omitted, it'll create a 10cm cube by default.
+
+The last set of numbers... **[0, 0.1, 0]** ...sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis. This is optional. If omitted, the object will not be rotated.
+
+All of the above applies to the **"magnetics"** section as well. The only difference is that the default size of a magnetic item is **[5, 5, 0.5]**.
+
+### Starting Position
+* **StartPos** sets the starting position, but only if startPosXY is not set. Only the following are valid **"center", "bottomLeft", "bottomCenter", "bottomRight"**.
+* **StartPosXY** sets the starting position using the format "x, y" (in cm). The center of the world is "0, 0". If set, this will override **startPos**.
+* **StartRot** sets the starting rotation in degrees. Positive rotation is clockwise (...when view from top-down). Note that this setting is in **degrees** and **NOT radian**.
