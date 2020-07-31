@@ -3,10 +3,10 @@ This simply adds a dumb box. The box will have a physical body (ie. it can colli
 ## Configurations
 Default values are shown below.
 ```
-type: 'Box',
-options: {
-  height: 1,
-  width: 1,
-  depth: 1
+"type": "Box",
+"options": {
+  "height": 1,
+  "width": 1,
+  "depth": 1
 }
 ```
