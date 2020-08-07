@@ -6,6 +6,8 @@ Unlike an ultrasonic sensor, the laser range finder emits a narrow beam, allowin
 
 It works by sending out a single rays and checking if it hits any objects. Unlike the ultrasonic sensor, the laser range sensor does not consider the angle of incident.
 
+Coding-wise, use the Laser Range sensor just like you would an Ultrasonic Sensor - it's a specific customization.
+
 ## Differences from a real sensor
 
 * The simulated sensor uses a ray of zero width. The field of view of a real laser range finder can vary widely depending on the model; ranges from 0.5 degrees to 25 degrees are commonly found, but a real sensor will never have a zero degrees field of view.
