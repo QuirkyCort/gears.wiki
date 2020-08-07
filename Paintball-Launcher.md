@@ -20,7 +20,7 @@ Default values are shown below.
   "drawBackLimit": -1000,
   "powerScale": 2,
   "maxSpeed": 600,
-  "color": 0,
+  "color": 1,
   "ttl": 10000,
   "ammo": -1
 }
