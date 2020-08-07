@@ -1,6 +1,6 @@
 The Paintball challenges all involve using your robot to hit targets using a [[paintball launcher]].
-The [[launcher|paintball launcher]] behaves more like a canon, and less of a high-pressure paintball gun.
 
+The [[launcher|paintball launcher]] behaves more like a canon, and less of a high-pressure paintball gun.
 The idea is to simulate a parabolic flight of a paint capsule that explodes on contact with a surface.
 
 ## Firing Range
