@@ -20,7 +20,7 @@ Default values are shown below.
   "drawBackLimit": -1000,
   "powerScale": 2,
   "maxSpeed": 600,
-  "color": 1,
+  "color": 0,
   "ttl": 10000,
   "ammo": -1
 }
@@ -31,7 +31,7 @@ powerScale: This is multiplied by the spring drawback to determine the initial v
 
 maxSpeed: The maximum rotation speed of the motor. This is NOT the maximum speed of the paintball.
 
-color: Color of the paintball. From 0 to 5, they are Blue, Cyan, Green, Yellow, Red, Magenta
+color: Color of the paintball. From 0 to 5, they are Cyan, Green, Yellow, Red, Magenta, Blue
 
 ttl: Time-To-Live in milliseconds. After this duration, the paintball will be removed.
 
