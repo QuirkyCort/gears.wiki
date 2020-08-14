@@ -9,7 +9,7 @@ You can safely ignore these fields. Do not change them.
 ### Image
 * **image**: This selects the built-in image.
 * **imageURL**: This is for using your own external image. You'll need to first upload the image to a compatible website (...I recommend using Imgur), and obtain the URL of the image. Be sure to **use the URL of the image** and **NOT the URL of the Imgur page** (...right click on the image, then "Copy image location/address").
-* **imageScale**: This scales the image (eg. If **imageScale** is set to 2, every pixel will be equivalent to 2mm). By default, **imageScale** is 1 (1px in the image is equal to 1mm in the world).
+* **imageScale**: This scales the image (eg. If set to 2, every pixel will be equivalent to 2mm). The default is 1 (1px in the image is equal to 1mm in the world).
 
 ### Walls
 * These are the same as what you see in the configuration window: **wall, wallHeight, wallThickness**
