@@ -9,6 +9,7 @@ You can safely ignore these fields. Do not change them.
 ### Image
 * **image**: This selects the built-in image.
 * **imageURL**: This is for using your own external image. You'll need to first upload the image to a compatible website (...I recommend using Imgur), and obtain the URL of the image. Be sure to **use the URL of the image** and **NOT the URL of the Imgur page** (...right click on the image, then "Copy image location/address").
+* **imageScale**: This scales the image (eg. If **imageScale** is set to 2, every pixel will be equivalent to 2mm). By default, **imageScale** is 1 (1px in the image is equal to 1mm in the world).
 
 ### Walls
 * These are the same as what you see in the configuration window: **wall, wallHeight, wallThickness**
@@ -23,12 +24,14 @@ You can add obstacles (...immovable, blocks robot movement) and magnetic items (
 
 ```
   "obstacles": [
+    [[-50, 10, 0], [10,20,40], [0, 0.1, 0], "#FF00AA80"],
     [[-50, 10, 0], [10,20,40], [0, 0.1, 0]],
     [[-70, 20, 0], [10,10,40]],
     [[-50, -20, 0]]
   ],
   "magnetics": [
-    [[50, -10, 0], [10, 10, 1], [0, -0.2, 0]],
+    [[-50, 10, 0], [10,20,40], [0, 0.1, 0], "#F00"],
+    [[-50, 10, 0], [10,20,40], [0, 0.1, 0]],
     [[70, -30, 0], [10, 10, 1]],
     [[50, 20, 0]]
   ],
@@ -36,15 +39,17 @@ You can add obstacles (...immovable, blocks robot movement) and magnetic items (
 
 Let's examine the first obstacle...
 ```
-[[-50, 10, 0], [10,20,40], [0, 0.1, 0]]
+[[-50, 10, 0], [10,20,40], [0, 0.1, 0], "#FF00AA80"]
 ```
 The first set of numbers... **[-50, 10, 0]** ...sets the position of the obstacle. First number is for left-right, second is forward-back, and the last is up-down. Note that the center of the world is **[0, 0, 0]**.
 
 The second set of numbers... **[10,20,40]** ...sets the size of the object. First number is for width, second for depth, third for height. This is optional and if omitted, it'll create a 10cm cube by default.
 
-The last set of numbers... **[0, 0.1, 0]** ...sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis. This is optional. If omitted, the object will not be rotated.
+The third set of numbers... **[0, 0.1, 0]** ...sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis. This is optional. If omitted, the object will not be rotated.
 
-All of the above applies to the **"magnetics"** section as well. The only difference is that the default size of a magnetic item is **[5, 5, 0.5]**.
+The final string value... **"#FF00AA80"** ...represents the color. The red component is "FF" (255), green is "00" (0), blue is "AA" (170), and the alpha (transparency) is "80" (128). If omitted, alpha will be set to 255 (fully opaque). You may also use the three or four digits shorthand notation (...as shown in the second example). The default color for an an obstacle is "#E6808080".
+
+All of the above applies to the **"magnetics"** section as well. The only difference is that the default size of a magnetic item is **[5, 5, 0.5]**, and the default color is "#1AE61AFF".
 
 ### Starting Position
 * **StartPos** sets the starting position, but only if startPosXY is not set. Only the following are valid **"center", "bottomLeft", "bottomCenter", "bottomRight"**.
