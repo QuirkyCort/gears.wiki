@@ -1,4 +1,13 @@
-### Start
+### Robot Configurator
+* Click **"Robot -> Robot Configurator"** (...or use this [link](https://gears.aposteriori.com.sg/configurator.html))
+* Click **"Robot -> Select Robot"** and choose the robot that is closest to your desired configuration. Click **"Ok"**.
+* Select the part you want to edit from the component window on the left, and change it's parameters in the settings window on the right.
+* Some settings comes with both a slider and an input box. If you can't get the value you want using the slider, type into the input box instead.
+* New parts can be added to the Body, ArmActuator, or SwivelActuator only. Select one of these parts and click **"Add"**.
+* Click the **"Save"** button to temporarily save your changes, and the **"Revert"** button to revert to your last saved change.
+* When satisfied with your custom robot, click **"Robot -> Save to file"**. This will save a JSON file to your computer. You can then return to Gears and load this robot.
+
+### Start (JSON)
 * Click **"Robot -> Select Robot"** and choose the robot that is closest to your desired configuration. Click **"Ok"**.
 * Click **"Robot -> Save to file"**.
 * Open the saved file in your text editor or JSON editor.
@@ -16,6 +25,10 @@ These are the wheels parameters.
 * There's a small gap between the body and the wheel. This parameter controls the size of this gap: **wheelToBodyOffset**
 * **bodyEdgeToWheelCenterY**: Distance between center of wheel and the bottom of the body.
 * **bodyEdgeToWheelCenterZ**: Distance between the center of wheel and the front of the body.
+
+These are for the rear caster.
+* **casterDiameter**: Diameter of the caster. If left blank, it'll default to be the same as the wheel diameter.
+* **casterOffsetZ**: Normally, the caster is flush with the back of the robot body. This option can be used to offset it forward or backwards.
 
 These controls the physics parameters. The units do not have any significant meaning.
 * These controls the simulated mass: **bodyMass, wheelMass**
