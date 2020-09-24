@@ -22,7 +22,8 @@ Default values are shown below.
   "maxSpeed": 600,
   "color": 0,
   "ttl": 10000,
-  "ammo": -1
+  "ammo": -1,
+  "splatterTTL": -1
 }
 ```
 drawBackLimit: The limit that you can pull back the spring in degrees.
@@ -36,3 +37,5 @@ color: Color of the paintball. From 0 to 5, they are Cyan, Green, Yellow, Red, M
 ttl: Time-To-Live in milliseconds. After this duration, the paintball will be removed.
 
 ammo: The amount of ammo available to the launcher at start. Set to "-1" for unlimited ammo. Some worlds may limit the available ammo and will override this setting.
+
+splatterTTL: Time-To-Live in milliseconds for the paint splatter. After this duration, the paint splatter will be removed. Set a negative number to last forever.
