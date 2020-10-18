@@ -1,4 +1,4 @@
-This simulates a spring-loaded paintball launcher. It's a possible, if challenging build, using a typical educational robotics kit, but will likely be much larger and perform poorer than the one in the simulator.
+This simulates a spring-loaded paintball launcher. It's a possible, if challenging build, using a typical educational robotics kit, but will likely be much larger and perform poorer than the one in the simulator (See [here](https://www.aposteriori.com.sg/2020/10/18/lego-ev3-ball-launcher/) for one such build).
 
 To operate the launcher, you must first run the motor in reverse (eg. "run motor on port D at 100% for -2 rotations"). This will pull the spring back. The further back you pull the spring, the more powerful the eventual launch. The default configurations allows you to pull it back for at most 1000 degrees.
 
