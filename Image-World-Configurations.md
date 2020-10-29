@@ -19,6 +19,10 @@ You can safely ignore these fields. Do not change them.
 * groundRestitution and wallRestitution controls how "bouncy" the object is when collided with. A value of 1 will make for a very "bouncy" interaction.
 * If you have added any obstacles, they'll uses the physics parameters for the wall.
 
+### Missions
+* **missions** will add the default mission models for the image if set to true.
+* If you have added your own obstacles and magnetics, this option will be ignored (ie. you cannot combine both default and custom models).
+
 ### Obstacles and Magnetics
 You can add obstacles (...immovable, blocks robot movement) and magnetic items (...movable, can be attracted by the robot's magnet) to your game world. Here's an example...
 
