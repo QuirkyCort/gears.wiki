@@ -27,6 +27,7 @@ The robot and image world are highly customizable through editing of their downl
 ## Video Tutorials
 
 [Ultrasonic Sensor tutorial contributed by Kit Mun](https://youtu.be/BIVv3m1G72M)
+
 [Line Following Tutorial contributed by Maya (Wings of Dawn Robotics Club)](https://youtu.be/gUrIye0XJ3E)
 
 ## FAQ ([link](https://github.com/QuirkyCort/gears/wiki/FAQ))
