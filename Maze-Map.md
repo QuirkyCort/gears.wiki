@@ -1,5 +1,7 @@
 This world generates a configurable maze. There are many challenges that can take place on this world, and some are described below.
 
+Here's a video of a GearsBot solving the maze : [YouTube Video](https://youtu.be/1IJO9EYzUwQ)
+
 ## Configurations
 
 ### Maze Type
