@@ -63,10 +63,10 @@ Default values are...
 ```
 
 * **type**: May be "box", "cylinder", or "sphere".
-* **position**: Sets the position of the obstacle. First number is for left-right, second is forward-back, and the last is up-down. Note that the center of the world is **[0, 0, 0]**. Note that this is based on the center of the object (ie. if you set [0,0,0], the object will be embedded halfway through the floor).
+* **position**: Sets the position of the obstacle. First number is for left-right, second is forward-back, and the last is up-down. Note that the center of the world is **[0, 0, 0]**. Note that this is based on the **center** of the object (ie. if you set [0,0,0], the object will be embedded halfway through the floor), which is different from the old format.
 * **size**: Sets the size of the object. For a box, it is [width, depth, height]. For a cylinder, it is [height, diameter]. For a sphere, it is [diameter].
 * **rotationMode**: May be "degrees" or "radians".
-* **rotation**: Sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis.
+* **rotation**: Sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis. Values may be in degrees or radians depending on rotationMode.
 * **color**: Color in Red, Green, Blue, Alpha format. If Alpha is omitted, it'll be set to "FF" (fully opaque). You may also use the three or four digits shorthand notation.
 * **physicsOptions**: May be "fixed", "moveable", false, or an object containing the BabylonJS physics options. Setting false will create a physicsless object (...robot can drive through it). To set custom physics options, use the following format...
 
