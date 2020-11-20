@@ -23,7 +23,68 @@ You can safely ignore these fields. Do not change them.
 * **missions** will add the default mission models for the image if set to true.
 * If you have added your own obstacles and magnetics, this option will be ignored (ie. you cannot combine both default and custom models).
 
-### Obstacles and Magnetics
+### Objects
+You can add fixed (...immovable, blocks robot movement), moveable, and physicsless (...robot can drive through it) objects to your game world. Here's an example...
+
+```
+  "objects": [
+    {
+      "type": "sphere",
+      "position": [0,20,10],
+      "size": [10],
+      "color": "#FF0000FF",
+      "physicsOptions": "moveable",
+      "magnetic": true
+    },
+    {
+      "type": "box",
+      "position": [20,20,10],
+      "size": [10,10,10],
+      "rotation": [0,0,45],
+      "color": "#00FF00FF",
+      "physicsOptions": "fixed"
+    }
+  ],
+```
+
+This adds a moveable red sphere and a fixed green box to the game world. Any options that is unspecified (...the sphere didn't specify a rotation) will use the default value. All options are optional (...an empty object "{}" is valid).
+
+Default values are...
+
+```
+  type: "box",
+  position: [0,0,0],
+  size: [10,10,10],
+  rotationMode: "degrees",
+  rotation: [0,0,0],
+  color: "#E6808080",
+  physicsOptions: "fixed",
+  magnetic: false
+```
+
+* **type**: May be "box", "cylinder", or "sphere".
+* **position**: Sets the position of the obstacle. First number is for left-right, second is forward-back, and the last is up-down. Note that the center of the world is **[0, 0, 0]**. Note that this is based on the center of the object (ie. if you set [0,0,0], the object will be embedded halfway through the floor).
+* **size**: Sets the size of the object. For a box, it is [width, depth, height]. For a cylinder, it is [height, diameter]. For a sphere, it is [diameter].
+* **rotationMode**: May be "degrees" or "radians".
+* **rotation**: Sets the rotation. First number is for rotation about the left-right axis, second is for up-down axis, and the last is for the forward-back axis.
+* **color**: Color in Red, Green, Blue, Alpha format. If Alpha is omitted, it'll be set to "FF" (fully opaque). You may also use the three or four digits shorthand notation.
+* **physicsOptions**: May be "fixed", "moveable", false, or an object containing the BabylonJS physics options. Setting false will create a physicsless object (...robot can drive through it). To set custom physics options, use the following format...
+
+```
+  // Default for "moveable"
+  // "fixed" uses the same settings, but with mass set to 0.
+  physicsOptions = {
+    mass: 10,
+    friction: 0.1,
+    restitution: 0.1
+  }
+```
+* **magnetic**: May be true or false. If set to true, the object can be attracted by the robot's magnet.
+
+
+### Obstacles and Magnetics (deprecated)
+Please use the new "objects" format instead. The "obstacles" and "magnetics" format remains available for compatibility with older configuration files, but should not be used for new configurations.
+
 You can add obstacles (...immovable, blocks robot movement) and magnetic items (...movable, can be attracted by the robot's magnet) to your game world. Here's an example...
 
 ```
