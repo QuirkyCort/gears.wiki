@@ -29,6 +29,7 @@ We support most, but not all the [Python API for Ev3dev](https://python-ev3dev.r
 | GyroSensor | Yes |
 | UltrasonicSensor | Yes |
 ||* other_sensor_present will always return False |
+| TouchSensor | Yes |
 | **Sound** |
 | Sound | Yes |
 ||* speak, play_tone, beep, set_volume, and get_volume are working |
