@@ -20,4 +20,4 @@
 
 # Others
 
-* [Box Block](https://github.com/QuirkyCort/gears/wiki/Box-Block)
+* [Dumb (Box, Cylinder, Sphere) Block](https://github.com/QuirkyCort/gears/wiki/Dumb-Blocks)
