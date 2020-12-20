@@ -1,4 +1,4 @@
-This virtual sensor provides the X and Y position of the robot. The center of the map is usually (0,0), and the robot starts facing towards the positive Y direction.
+This virtual sensor provides the X and Y position and altitude of the robot. The center of the map is usually (0,0,0), and the robot starts facing towards the positive Y direction.
 
 ## Working Principles (Simulator)
 
