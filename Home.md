@@ -24,12 +24,6 @@ This section describes the challenges available under the "World" button in the 
 
 The robot and image world are highly customizable through editing of their downloaded configuration files. This can be useful in creating your own missions and challenges. Read the customization guide to learn how.
 
-## Video Tutorials
-
-[Ultrasonic Sensor tutorial contributed by Kit Mun](https://youtu.be/BIVv3m1G72M)
-
-[Basic Line-Following tutorials by Yoni](https://www.youtube.com/playlist?list=PLVneCsvkxxleq0lx_EgQvLfauwp6CjOiN)
-
-[Line Following Tutorial contributed by Maya (Wings of Dawn Robotics Club)](https://youtu.be/gUrIye0XJ3E)
+## Tutorials ([link](https://github.com/QuirkyCort/gears/wiki/Tutorials))
 
 ## FAQ ([link](https://github.com/QuirkyCort/gears/wiki/FAQ))
