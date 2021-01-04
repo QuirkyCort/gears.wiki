@@ -9,6 +9,7 @@ You can safely ignore these fields. Do not change them.
 ### Image
 * **image**: This selects the built-in image.
 * **imageURL**: This is for using your own external image. You'll need to first upload the image to a suitable website (**Most image hosting sites will NOT work.** See [here](https://webglfundamentals.org/webgl/lessons/webgl-cors-permission.html) for details. **Imgur will work and is recommended.**), and obtain the URL of the image. Be sure to **use the URL of the image** and **NOT the URL of the Imgur page** (...right click on the image, then "Copy image location/address").
+* **imageFile**: If you see this line, you **must remove it**. This option is only used internally for manual loading of local files. It cannot work with a shared configurations file.
 * **imageScale**: This scales the image (eg. If set to 2, every pixel will be equivalent to 2mm). The default is 1 (1px in the image is equal to 1mm in the world).
 
 ### Walls
