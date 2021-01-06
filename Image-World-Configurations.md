@@ -81,7 +81,7 @@ Default values are...
   }
 ```
 * **magnetic**: May be true or false. If set to true, the object can be attracted by the robot's magnet.
-
+* **laserDetection** and **ultrasonicDetection**: May be set to "invisible" (The rays passes through the object as if it is not there. Object cannot be detected, but the sensor can detect object behind it.), "absorb" (The rays are absorbed by the object with no reflection. Sensor cannot detect objects behind it.), or "normal" (The rays are reflected back normally. Object can be detected.) If not set, they will default to "normal" for an object with physics and "invisible" for a physicsless object.
 
 ### Obstacles and Magnetics (deprecated)
 Please use the new "objects" format instead. The "obstacles" and "magnetics" format remains available for compatibility with older configuration files, but should not be used for new configurations.
