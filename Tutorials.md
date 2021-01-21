@@ -1,4 +1,5 @@
 ## Tutorial Sites
+* [Lessons for beginners](https://www.aposteriori.com.sg/oasis-primary-robotics/) by [A Posteriori](https://www.aposteriori.com.sg)
 * [Comprehensive tutorial](https://sites.google.com/view/mintgenie/home/gearsbot-tutorial) by [MINT Genie](https://www.mintgenie.de/)
 
 ## Video Tutorials
