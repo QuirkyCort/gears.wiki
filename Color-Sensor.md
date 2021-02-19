@@ -12,6 +12,28 @@ It works by simulating a virtual camera at the sensor location, capturing an ima
 
 * The Lego EV3 is capable of making thousands of color sensor readings per second. As the process of rendering an image for the virtual camera is slow, the number of readings per second for the simulated sensor is much lower. Depending on the CPU and graphics card, you may see as little as 20 - 30 readings per second.
 
+## Colors names and numbers
+
+When reading "color", the sensor will return the values...
+* 1: BLACK
+* 2: BLUE
+* 3: GREEN
+* 4: YELLOW
+* 5: RED
+* 6: WHITE
+* 7: BROWN
+
+These are the same values used by the EV3, but unlike the real EV3, the Gears color sensor will never return a '0' (No color).
+
+When reading "color name", the sensor will return the values...
+* Black
+* Blue
+* Green
+* Yellow
+* Red
+* White
+* Brown
+
 ## Configurations
 Default values are shown below.
 ```
