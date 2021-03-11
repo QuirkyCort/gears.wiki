@@ -119,5 +119,5 @@ All of the above applies to the **"magnetics"** section as well. The only differ
 
 ### Starting Position
 * **StartPos** sets the starting position, but only if startPosXY is not set. Only the following are valid **"center", "bottomLeft", "bottomCenter", "bottomRight"**.
-* **StartPosXY** sets the starting position using the format "x, y" (in cm). The center of the world is "0, 0". If set, this will override **startPos**.
+* **StartPosXY** sets the starting position using the format "x, y" (in cm). The center of the world is "0, 0". If set, this will override **startPos**. You can also set the altitude using the format "x, y, z" (in cm).
 * **StartRot** sets the starting rotation in degrees. Positive rotation is clockwise (...when view from top-down). Note that this setting is in **degrees** and **NOT radian**.
