@@ -1,3 +1,10 @@
+### IMAGE WORLD IS BEING DEPRECATED
+DO NOT USE IMAGE WORLD FOR NEW DESIGNS
+
+Image world is now replaced by Custom world and Missions world. If you have a world file that was designed using image world, it will continue to work. I have no plans to remove image world in the near future.
+
+The new Custom world provides many more capabilities, and is supported by the graphic world builder. If you wish to convert your old world file to the new custom world format, you can do so by simply editing the JSON and changing "worldName" to "custom", **provided** that you are not using "obstacles" and "magnetics" in your file (..."objects" are fine).
+
 ### Start
 * Click **"World -> Generate from image"** and set the options accordingly. **DO NOT** click **"Ok"**. Instead, click **"Save"** when done.
 * Open the saved file in your text editor or JSON editor.
