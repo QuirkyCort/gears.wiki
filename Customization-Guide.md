@@ -1,11 +1,13 @@
-The robot can be customized using the Robot Configurator (...under "Robot => Robot Configurator"). And both the robot and the image world are customizable by editing their [JSON (Javascript Object Notation)](https://en.wikipedia.org/wiki/JSON) configuration files. If you're comfortable with the JSON format, you can edit it using any text editor. Otherwise, the use of a specialized JSON editor such as the [JSON Editor Online](https://jsoneditoronline.org) can help minimize errors.
+The robot can be customized using the Robot Configurator (...under "Robot => Robot Configurator"). 
 
-Besides the image world, all other worlds are also capable of saving a configuration file. However, the image world has some hidden configurations that are only accessible through JSON editing (...adding of obstacles and magnetic objects).
+Custom world can be built and edited using the World Builder (...under "Worlds => World Builder").
+
+Both the robot and the world configuration files are in [JSON (Javascript Object Notation)](https://en.wikipedia.org/wiki/JSON) format. If you're comfortable with the JSON format, you can edit it using any text editor (eg. notepad) or a specialized JSON editor such as the [JSON Editor Online](https://jsoneditoronline.org).
 
 Unless otherwise stated, all distances are in cm and all angles are in radians.
 
 ### [Robot Configurations](https://github.com/QuirkyCort/gears/wiki/Robot-Configurations)
 
-### Custom World Configurations (Documentations coming soon!)
+### (NEW!) Custom World Configurations (Documentations coming soon!)
 
 ### [Image World Configurations (Deprecated)](https://github.com/QuirkyCort/gears/wiki/Image-World-Configurations)
