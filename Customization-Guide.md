@@ -6,4 +6,6 @@ Unless otherwise stated, all distances are in cm and all angles are in radians.
 
 ### [Robot Configurations](https://github.com/QuirkyCort/gears/wiki/Robot-Configurations)
 
-### [Image World Configurations](https://github.com/QuirkyCort/gears/wiki/Image-World-Configurations)
+### Custom World Configurations (Documentations coming soon!)
+
+### [Image World Configurations (Deprecated)](https://github.com/QuirkyCort/gears/wiki/Image-World-Configurations)
