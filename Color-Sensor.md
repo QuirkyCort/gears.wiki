@@ -1,7 +1,5 @@
 This simulates a color sensor, not unlike those found on a Lego EV3 robot.
 
-Note that the reflected light intensity is scaled to 100% and uses only the red channel.
-
 ## Working Principles (Simulator)
 
 It works by simulating a virtual camera at the sensor location, capturing an image, then processing the image pixels to determine the average RGB values. This approach allows the sensor to detect colors and textures on any object in the simulator, even if there are multiple objects in the field of view simultaneously. When capturing the image for the color sensor, all lightings are temporarily disabled, so the result is not affected by shadows or angle of lighting.
@@ -12,9 +10,14 @@ It works by simulating a virtual camera at the sensor location, capturing an ima
 
 * The Lego EV3 is capable of making thousands of color sensor readings per second. As the process of rendering an image for the virtual camera is slow, the number of readings per second for the simulated sensor is much lower. Depending on the CPU and graphics card, you may see as little as 20 - 30 readings per second.
 
+## Reflected light intensity
+
+The reflected light intensity is scaled to 100% and uses only the red channel.
+
 ## Colors names and numbers
 
-When reading "color", the sensor will return the values...
+When reading "color", the sensor will return a number representing the color. For example, the number 5 represents red. The list of numbers and corresponding colors are as follows...
+
 * 1: BLACK
 * 2: BLUE
 * 3: GREEN
@@ -33,6 +36,10 @@ When reading "color name", the sensor will return the values...
 * Red
 * White
 * Brown
+
+## Red, Green, Blue, RGB(list)
+
+These will return the value for each channel, ranging from 0 to 255. The "rgb (list)" setting returns all three color values in the form of a list.
 
 ## Configurations
 Default values are shown below.
