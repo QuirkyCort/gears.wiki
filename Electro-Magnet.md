@@ -8,6 +8,8 @@ To control the magnet, just set the speed of the motor that it is simulating. Tu
 
 * Like a real magnet, the power of the simulated magnet follows an inverse square law. However, unlike a real magnet, the simulated magnet uses the distance to the center of the object for its calculations. This means that a large object may be considered too far away, even if the electro-magnet is close to the surface of the object.
 
+* Setting the speed of the motor to a negative value will cause the electro-magnet to repel magnetic objects. A real electro-magnet would not do that, and this effect is unintentional (ie. a bug)... but it's a cool and useful effect, so I'm officially treating it as a feature.
+
 ## Configurations
 Default values are shown below.
 ```
