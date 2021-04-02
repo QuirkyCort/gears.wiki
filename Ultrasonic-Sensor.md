@@ -2,7 +2,7 @@ This simulates an ultrasonic sensor, not unlike those found on a Lego EV3 robot.
 
 ## Working Principles (Simulator)
 
-It works by sending out multiple rays (19 by default) in a fan shape and checking if any of them hit objects. If more than one ray hits objects, only the shortest distance will be used.
+It works by sending out multiple rays (21 by default) in a fan shape and checking if any of them hit objects. If more than one ray hits objects, only the shortest distance will be used.
 
 A real sensor works by detecting the returned echo, and is not effective when the angle of incident is too large as most of the sound will be reflected away from the sensor. The simulated sensor mimics this by checking the angle of incident where it hits an object, and ignore those where the angle of incident is greater than a configurable limit.
 
