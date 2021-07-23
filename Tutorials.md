@@ -1,7 +1,8 @@
 ## Tutorial Sites
 * [Tutorials targeted at beginners to intermediate levels](https://www.aposteriori.com.sg/gearsbot-tutorial/) by [A Posteriori](https://www.aposteriori.com.sg)
   * Intro to Gears
-  * Single and Double sensors line following including proportional controls
+  * Single and Double sensors line following, including proportional controls
+  * Navigating around obstacles on the line
 * [Lessons for beginners (8 to 12yo)](https://www.aposteriori.com.sg/oasis-primary-robotics/) by [A Posteriori](https://www.aposteriori.com.sg)
 * [Tutorials with videos covering some basic topics](https://sites.google.com/view/mintgenie/home/gearsbot-tutorial) by [MINT Genie](https://www.mintgenie.de/)
 
