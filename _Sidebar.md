@@ -7,6 +7,7 @@
 Python References
 * [Ev3dev](https://github.com/QuirkyCort/gears/wiki/Ev3dev-API-Support)
 * [Pybricks (NEW!)](https://github.com/QuirkyCort/gears/wiki/Pybricks-API-Support)
+* [Special Commands](https://github.com/QuirkyCort/gears/wiki/Special-Commands)
 
 [Customization Guide](https://github.com/QuirkyCort/gears/wiki/Customization-Guide)
 
