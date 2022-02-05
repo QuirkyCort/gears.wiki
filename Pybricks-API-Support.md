@@ -4,7 +4,7 @@ We support most, but not all the [Pybricks API](https://pybricks.com/ev3-micropy
 | --- | --- |
 | **hubs** |
 | EV3Brick | Yes |
-|| * buttons, light, screen, and battery not supported |
+|| * light, screen, and battery not supported |
 || * speaker do not support play_notes(), play_file(), and set_speech_options() |
 | **ev3devices** |
 | Motor | Yes |
