@@ -16,6 +16,7 @@
 * [Electro-Magnet](https://github.com/QuirkyCort/gears/wiki/Electro-Magnet) *
 * [Paintball Launcher](https://github.com/QuirkyCort/gears/wiki/Paintball-Launcher) *
 * Linear Actuator
+* Wheel Actuator
 
 \* _Virtual actuator that doesn't have a real life equivalent._
 
@@ -24,3 +25,4 @@
 * [Dumb Blocks (Box, Cylinder, Sphere)](https://github.com/QuirkyCort/gears/wiki/Dumb-Blocks)
 * [Radio](https://github.com/QuirkyCort/gears/wiki/Radio)
 * [Pen](https://github.com/QuirkyCort/gears/wiki/Pen)
+* Passive Wheel
