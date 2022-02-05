@@ -15,6 +15,7 @@
 * [Swivel Actuator](https://github.com/QuirkyCort/gears/wiki/Swivel-Actuator)
 * [Electro-Magnet](https://github.com/QuirkyCort/gears/wiki/Electro-Magnet) *
 * [Paintball Launcher](https://github.com/QuirkyCort/gears/wiki/Paintball-Launcher) *
+* Linear Actuator
 
 \* _Virtual actuator that doesn't have a real life equivalent._
 
