@@ -35,6 +35,6 @@ We support most, but not all the [Python API for Ev3dev](https://python-ev3dev.r
 ||* speak, play_tone, beep, set_volume, and get_volume are working |
 ||* espeak_opts for speak is ignored |
 ||* args for beep is ignored |
-| ** Button** |
+| **Button** |
 | Button | Yes |
 ||* evdev_device not supported. Don't see any uses for this property. |
