@@ -4,7 +4,7 @@
 * Select the part you want to edit from the component window on the left, and change it's parameters in the settings window on the right.
 * Some settings comes with both a slider and an input box. If you can't get the value you want using the slider, type into the input box instead.
 * Some rarely used options are only available by editing the JSON file. See the component's wiki page for a full list of options.
-* New parts can be added to the Body, ArmActuator, or SwivelActuator only. Make sure one of them is selected before clicking **"Add"**.
+* New parts can be added to the Body, ArmActuator, SwivelActuator, LinearActuator, WheelActuator, and PassiveWheel only. Make sure one of them is selected before clicking **"Add"**.
 * Click the **"Save"** button to temporarily save your changes, and the **"Revert"** button to revert to your last saved change.
 * When satisfied with your custom robot, click **"Robot -> Save to file"**. This will save a JSON file to your computer. You can then return to Gears and load this robot.
 
