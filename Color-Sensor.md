@@ -28,7 +28,7 @@ When reading "color", the sensor will return a number representing the color. Fo
 
 These are the same values used by the EV3, but unlike the real EV3, the Gears color sensor will never return a '0' (No color).
 
-When reading "color name", the sensor will return the values...
+When reading "color name", the sensor will return the values (case sensitive)...
 * Black
 * Blue
 * Green
@@ -37,9 +37,19 @@ When reading "color name", the sensor will return the values...
 * White
 * Brown
 
+Note that Pybricks do not support color name. If running in Pybricks mode, you must use color number instead.
+
+When programming in blocks, you can use the "&lt;color&gt; as color &lt;number/name&gt;" block in comparisons like this...
+
+![](images/colorCompare.png)
+
+...or you can simply type in the number / color name like this.
+
+![](images/colorCompare2.png)
+
 ## Red, Green, Blue, RGB(list)
 
-These will return the value for each channel, ranging from 0 to 255. The "rgb (list)" setting returns all three color values in the form of a list.
+These will return the value for each channel, ranging from 0 to 255 (Ev3dev mode) and 0 to 100 (Pybricks mode). The "rgb (list)" setting returns all three color values in the form of a list.
 
 ## Configurations
 Default values are shown below.
