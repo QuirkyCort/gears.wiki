@@ -70,4 +70,17 @@ These create the objects that you'll expect.
 * **receiveShadows** allows shadows to be casted on an object.
 * **castShadows** allows the object to cast shadows on others.
 
-## 
+## animationMode
+
+* To enable animation, the **animationMode** must be set to either **Loop** or **Alternate**.
+* With **Loop**, the animation will restart from the beginning when it reaches its last position.
+* With **Alternate**, the animation will reverse when it reaches its last position.
+
+## animationKeys
+
+* Each key consists of a time (...in seconds), position, and rotation.
+* Place the object at its starting position then add the first key by clicking "Add Key".
+* Move the object to its next position, set the time you want it to arrive at that position, then set the second key by clicking "Add Key".
+* Repeat as many times as required, setting a different time for each key.
+* If you made a mistake, you can click "Edit" and delete the erroneous key from there.
+* To view the animation, from the menu bar, click "World -> Animate".
