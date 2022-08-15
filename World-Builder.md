@@ -42,6 +42,14 @@ These create the objects that you'll expect.
 * Cylinder. Only the first two size parameter are used (...for length and diameter respectively)
 * Sphere. Only the first size parameter is used (...for diameter)
 
+## Model
+
+* This starts with a default **!** (Exclamation mark) model. Select a different built-in model or provide a model URL to change it.
+* If providing a model URL, only **gltf** and **glb** format are currently supported. You can create your model in Blender, Tinkercad, OnShape, as well as many other 3D modeling software.
+* Model files must be hosted on a CORS enable web-host. Github will work. Most others will not.
+* Model files may contain built-in animation. If available, these will be listed under **modelAnimation**.
+* Physics for models are based on their bounding box (...the flashing box around the model when it is selected). This is often much larger than desired. To work around this, make the model a **child** in a **compound**, and set it to **physicsless**. Set the parent object to the desired physics type (...fixed, moveable, or custom), and set its **opacity** to zero to hide it.
+
 ## Image Texture
 
 * Any image texture can be used for any object shape, but if you were to choose an image from the cylinder category for a box object, it probably won't look right.
@@ -75,6 +83,7 @@ These create the objects that you'll expect.
 * To enable animation, the **animationMode** must be set to either **Loop** or **Alternate**.
 * With **Loop**, the animation will restart from the beginning when it reaches its last position.
 * With **Alternate**, the animation will reverse when it reaches its last position.
+* While it's possible to animate an object with **Moveable** physics, this can cause glitches and should be avoided.
 
 ## animationKeys
 
