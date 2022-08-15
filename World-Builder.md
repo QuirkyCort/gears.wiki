@@ -50,6 +50,27 @@ These create the objects that you'll expect.
 * Model files may contain built-in animation. If available, these will be listed under **modelAnimation**.
 * Physics for models are based on their bounding box (...the flashing box around the model when it is selected). This is often much larger than desired. To work around this, make the model a **child** in a **compound**, and set it to **physicsless**. Set the parent object to the desired physics type (...fixed, moveable, or custom), and set its **opacity** to zero to hide it.
 
+## Compound
+
+The compound object starts empty, but you can add other objects to it. All objects added to a compound will behave as a single object. This allows you to create moveable shapes such as a dumbbell (...two spheres connected by a cylinder), using multiple basic objects.
+
+* To add objects to a compound, select the compound first then click **Add**.
+* The first object in a compound is the **parent** all other objects are **children**.
+* The center of gravity and physics settings are based on the parent only. Example; If the parent's mass is set to 100, and the child mass is set to 200, the total mass of the compound object will be 100 (...child's settings are ignored).
+* If a child's **physicsOptions** is set to **Physicsless**, the child will move with the parent, but will not interact with other object.
+* Position and rotation of children object are relative to the parent. So if you move the parent, the children will move with it.
+
+## Hinge
+
+The hinge object starts empty, but is visible as a transparent red cylinder (...this is visible in the World Builder, but hidden by default in the simulator). The hinge object allows you to connect two objects using a hinge (ie. can rotate about the hinge axis, but cannot translate or rotate about other axes).
+
+* To add object to a hinge, select the hinge first then click **Add**.
+* You can only add a single object to a hinge. If you need multiple objects, first add a compound to the hinge, then add objects to the compound instead.
+* At least one side of the hinge must be **Moveable**. If both sides are **Fixed**, then no rotation is possible.
+* The size of the hinge has no impact on its behavior.
+* The hinge object does not need to be touching the objects it is connecting.
+* To make a hinge rotate on its own, you can set a **speed** and **maxForce**.
+
 ## Image Texture
 
 * Any image texture can be used for any object shape, but if you were to choose an image from the cylinder category for a box object, it probably won't look right.
