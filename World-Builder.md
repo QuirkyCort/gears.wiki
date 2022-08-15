@@ -67,7 +67,8 @@ The hinge object starts empty, but is visible as a transparent red cylinder (...
 * To add object to a hinge, select the hinge first then click **Add**.
 * You can only add a single object to a hinge. If you need multiple objects, first add a compound to the hinge, then add objects to the compound instead.
 * At least one side of the hinge must be **Moveable**. If both sides are **Fixed**, then no rotation is possible.
-* The size of the hinge has no impact on its behavior.
+* Objects on the two side of the hinge will not interact with each other. If you need to work around this, create a third object, place it where you want to block the hinge movement, and hide it. This won't work if both sides of the hinge needs to be moveable.
+* The size of the hinge has no impact on its behavior. It's purely cosmetic.
 * The hinge object does not need to be touching the objects it is connecting.
 * To make a hinge rotate on its own, you can set a **speed** (...in radians per second) and **maxForce**.
 * If the **maxForce** is too low, it may be insufficient for the hinge to rotate. This is especially so when the hinge needs to overcome gravity to turn. 1,000 is often a good starting value to start testing.
@@ -102,6 +103,7 @@ The hinge object starts empty, but is visible as a transparent red cylinder (...
 * The ground always receives shadows and the robot always cast shadows.
 * **receiveShadows** allows shadows to be casted on an object.
 * **castShadows** allows the object to cast shadows on others.
+* Casting and receiving shadows can have a significant performance impact.
 
 ## animationMode
 
