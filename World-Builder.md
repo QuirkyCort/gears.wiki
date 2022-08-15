@@ -46,3 +46,28 @@ These create the objects that you'll expect.
 
 * Any image texture can be used for any object shape, but if you were to choose an image from the cylinder category for a box object, it probably won't look right.
 * For cylinder images, the first 25% of the width is for the bottom, the last 25% of the width is for the top, and the middle 50% is for the side. See the [built-in images on Github](https://github.com/QuirkyCort/gears/tree/master/public/textures/cylinder) for samples.
+* As always, images must be hosted on a CORS enable web-host. Imgur and Github will work. Most others will not.
+
+## Physics
+
+* Fixed objects cannot move. You can create a fixed object by either selecting the **Fixed** physicsOption, or selecting **Custom** and setting the mass to 0.
+* Moveable objects can be moved. Any object set to **Moveable** or **Custom** with a non-zero mass will be moveable.
+* Physicsless objects do not interact with others (ie. your robot can pass through it).
+
+## Magnetic
+
+* Allow the object to be picked up by the robot magnet.
+
+## laserDetection, ultrasonicDetection
+
+* Invisible. The object will be undetectable by laser / ultrasonic. The object will not block detection of objects behind it.
+* Absorb with no reflection. The object will be undetectable by laser / ultrasonic. The object will not allow laser / ultrasonic rays from passing through it, so other objects behind it will be hidden as well.
+
+## receiveShadows, castShadows
+
+* By default, objects do not cast shadows and shadows cannot be casted on them.
+* The ground always receives shadows and the robot always cast shadows.
+* **receiveShadows** allows shadows to be casted on an object.
+* **castShadows** allows the object to cast shadows on others.
+
+## 
