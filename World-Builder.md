@@ -69,7 +69,11 @@ The hinge object starts empty, but is visible as a transparent red cylinder (...
 * At least one side of the hinge must be **Moveable**. If both sides are **Fixed**, then no rotation is possible.
 * The size of the hinge has no impact on its behavior.
 * The hinge object does not need to be touching the objects it is connecting.
-* To make a hinge rotate on its own, you can set a **speed** and **maxForce**.
+* To make a hinge rotate on its own, you can set a **speed** (...in radians per second) and **maxForce**.
+* If the **maxForce** is too low, it may be insufficient for the hinge to rotate. This is especially so when the hinge needs to overcome gravity to turn. 1,000 is often a good starting value to start testing.
+* If you set the **speed** to zero, and give it a non-zero **maxForce**, you will create a hinge that tends to slow down and stop. This is useful for...
+    * Making a pendulum slow down and stop. Without this, the pendulum may swing forever once disturbed.
+    * Making a wheeled vehicle slow down and stop. Without this, the vehicle may start rolling on its own even without a robot pushing it, and it may roll forever once pushed.
 
 ## Image Texture
 
@@ -114,3 +118,7 @@ The hinge object starts empty, but is visible as a transparent red cylinder (...
 * Repeat as many times as required, setting a different time for each key.
 * If you made a mistake, you can click "Edit" and delete the erroneous key from there.
 * To view the animation, from the menu bar, click "World -> Animate".
+
+# Randomization
+
+It's possible to create randomization in the created world, but this will require you to edit the generated json file. See [this page](https://github.com/QuirkyCort/gears-contributions/tree/main/worlds/custom-world/Demo) for documentations and samples on how to do this.
