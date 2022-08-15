@@ -1,6 +1,48 @@
 # World Builder
+
 * In Gears, click "Worlds -> World Builder" (...or use this [link](https://gears.aposteriori.com.sg/builder.html))
 * If you have an existing world that you'll like to modify, click "File -> Load world from file".
 * You can find editable versions of the built-in worlds from the [GearsBot github page](https://github.com/QuirkyCort/gears/tree/master/public/worlds)
 * There are also some editable worlds on [here](https://github.com/QuirkyCort/gears-contributions/tree/main/worlds/custom-world)
 
+# Ground
+
+* Every world **MUST** have a ground image.
+* You can select one of the built-in image or provide your own via a URL.
+* Images must be hosted on a CORS enable web-host. Imgur and Github will work. Most others will not.
+* If hosting the image on Github, be sure to provide the URL to the file itself (aka "raw"), and not the Github page for the file.
+* The ground image will determine the dimension of your ground, but you can scale it using **imageScale**, **uScale**, and **vScale**.
+* Friction determines how slippery the ground is, while restitution affects how things bounces off the ground.
+
+# Wall
+
+* This only works with a box ground. With other types of ground, it will be disabled.
+
+# Timer
+
+* Used to set a timer for your world. Timer only starts when the user clicks the "Play" button in GearsBot.
+* When the timer ends, you can choose to stop the robot. If enabled, this will stop the running program and send a stop command to the robot.
+
+# Robot
+
+* Used to set the starting position and rotation.
+
+# Animation
+
+* If **restartAnimationOnRun** is enabled, any animated object will return to their starting position when the player clicks the "Play" button in GearsBot.
+
+# Objects
+
+This is where objects are added to the world.
+
+## Box, Cylinder, Sphere
+
+These create the objects that you'll expect.
+
+* Cylinder. Only the first two size parameter are used (...for length and diameter respectively)
+* Sphere. Only the first size parameter is used (...for diameter)
+
+## Image Texture
+
+* Any image texture can be used for any object shape, but if you were to choose an image from the cylinder category for a box object, it probably won't look right.
+* For cylinder images, the first 25% of the width is for the bottom, the last 25% of the width is for the top, and the middle 50% is for the side. See the [built-in images on Github](https://github.com/QuirkyCort/gears/tree/master/public/textures/cylinder) for samples.
